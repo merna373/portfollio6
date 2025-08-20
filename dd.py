@@ -4,7 +4,7 @@ from openai import OpenAI
 # Initialize client
 client = OpenAI(
     base_url="https://router.huggingface.co/v1",
-    api_key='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', # Replace with your actual Hugging Face token
+    api_key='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', # Replace with your actual Hugging Face token
 )
 
 st.title("Egypt Tour Planner Chatbot")
@@ -181,6 +181,7 @@ if st.session_state.selected_language:
         if st.session_state.itinerary is not None:
             st.subheader(current_button_texts["suggested_itinerary"])
             st.write(st.session_state.itinerary)
+
 
 
 
